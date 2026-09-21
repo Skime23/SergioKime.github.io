@@ -1,4 +1,4 @@
-<img src="https://i.ibb.co/mC6fXP2c/Gemini-Generated-Image-ue1i2tue1i2tue1i-1-1.png" align="right" width="150" style="border-radius: 50%; margin-left: 20px;">
+<img src="https://lh3.googleusercontent.com/d/1brbKt7WrPO189QHPlaJLMWArEFWriWuo" align="right" width="150" style="border-radius: 50%; margin-left: 20px;">
 
 <div align="center">
 <h1>📊 Portfólio de Business Intelligence</h1>
